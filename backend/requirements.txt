@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pymongo
+python-dotenv
+requests
+scikit-learn
+passlib[bcrypt]
+python-jose
